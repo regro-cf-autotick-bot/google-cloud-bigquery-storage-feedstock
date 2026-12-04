@@ -1,5 +1,5 @@
 {% set name = "google-cloud-bigquery-storage" %}
-{% set version = "2.43.0" %}
+{% set version = "2.44.0" %}
 
 package:
   name: {{ name|lower }}-split
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 6220ec388a49a8475c1aa63e3778e1be7b9dfdeebe591951f1cc56c791d13efd
+  sha256: 2ef3b22e4fecd367ad6d0dc5c2167a676e6913b78c932fb5259a211e0a35a42b
 
 build:
   number: 0
